@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chính sách quyền riêng tư — Ví Việt | Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #08090c;
+        --surface: #111318;
+        --border: rgba(255, 255, 255, 0.09);
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #10b981;
+        --accent-soft: rgba(16, 185, 129, 0.14);
+        --warn: #d97757;
+      }
+
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #f1f2f6;
+          --surface: #ffffff;
+          --border: rgba(15, 23, 42, 0.08);
+          --text: #111827;
+          --muted: #4b5563;
+          --accent: #059669;
+          --accent-soft: rgba(5, 150, 105, 0.1);
+          --warn: #c25937;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 32px 16px 56px;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        max-width: 780px;
+        margin: 0 auto;
+      }
+
+      .header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 24px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-weight: 700;
+        font-size: 18px;
+        border: 1px solid var(--border);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 24px;
+        line-height: 1.25;
+      }
+
+      .subtitle {
+        margin: 2px 0 0;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .lang-switch {
+        display: inline-flex;
+        padding: 4px;
+        border-radius: 10px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        gap: 4px;
+      }
+
+      .lang-btn {
+        border: 0;
+        background: transparent;
+        color: var(--muted);
+        padding: 6px 12px;
+        border-radius: 7px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .lang-btn.active {
+        background: var(--accent-soft);
+        color: var(--accent);
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 22px 24px;
+        margin-bottom: 16px;
+      }
+
+      .card h2 {
+        margin: 0 0 10px;
+        font-size: 17px;
+        color: var(--text);
+      }
+
+      .card p,
+      .card li {
+        color: var(--muted);
+        font-size: 14.5px;
+      }
+
+      .card p {
+        margin: 0 0 10px;
+      }
+
+      .card p:last-child {
+        margin-bottom: 0;
+      }
+
+      .card ul {
+        margin: 8px 0 0;
+        padding-left: 20px;
+      }
+
+      .card li + li {
+        margin-top: 6px;
+      }
+
+      strong {
+        color: var(--text);
+      }
+
+      .pill {
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-size: 12px;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      code {
+        background: rgba(128, 128, 128, 0.14);
+        padding: 1px 6px;
+        border-radius: 5px;
+        font-size: 13px;
+        color: var(--text);
+      }
+
+      .footer {
+        margin-top: 24px;
+        text-align: center;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      [data-lang="en"] {
+        display: none;
+      }
+
+      body.en [data-lang="vi"] {
+        display: none;
+      }
+
+      body.en [data-lang="en"] {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div class="brand">
+          <div class="badge" aria-hidden="true">V</div>
+          <div>
+            <h1 data-lang="vi">Chính sách quyền riêng tư — Ví Việt</h1>
+            <h1 data-lang="en">Privacy Policy — Ví Việt</h1>
+            <p class="subtitle" data-lang="vi">
+              Mã gói: <code>com.dinhviet.viviet</code> · Cập nhật lần cuối: 21/12/2026
+            </p>
+            <p class="subtitle" data-lang="en">
+              Package ID: <code>com.dinhviet.viviet</code> · Last updated: December 21, 2026
+            </p>
+          </div>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+          <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+        </div>
+      </header>
+
+      <!-- VIETNAMESE -->
+      <section data-lang="vi">
+        <div class="card">
+          <span class="pill">Nguyên tắc cốt lõi: Riêng tư &amp; Cục bộ 100%</span>
+          <h2>1. Lưu trữ dữ liệu hoàn toàn trên thiết bị</h2>
+          <p>
+            <strong>Ví Việt</strong> là ứng dụng quản lý chi tiêu cá nhân hoạt động theo mô hình
+            <strong>offline-first</strong>. Toàn bộ dữ liệu tài chính của bạn (giao dịch thu/chi, số dư ví,
+            ngân sách, khoản vay/nợ, danh mục tùy chỉnh) được lưu trực tiếp trên thiết bị của bạn.
+          </p>
+          <ul>
+            <li>Ứng dụng <strong>không</strong> vận hành máy chủ lưu trữ dữ liệu tài chính người dùng.</li>
+            <li>Ứng dụng <strong>không</strong> thu thập, phân tích hành vi, gắn quảng cáo hay bán dữ liệu cho bên thứ ba.</li>
+            <li>Bạn có thể xuất (CSV/JSON) hoặc xóa toàn bộ dữ liệu bất kỳ lúc nào ngay trong mục Cài đặt.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>2. Quyền đọc thông báo (NotificationListenerService)</h2>
+          <p>
+            Tính năng <strong>Bắt thông báo ngân hàng</strong> là tùy chọn do bạn tự bật và cấp quyền trên Android
+            nhằm giúp ghi nhận nhanh giao dịch từ thông báo biến động số dư.
+          </p>
+          <ul>
+            <li>
+              Dịch vụ <code>BankNotificationListenerService</code> chỉ kiểm tra thông báo phát sinh từ
+              <strong>danh sách ứng dụng ngân hàng và ví điện tử Việt Nam</strong> được khai báo sẵn (whitelist).
+            </li>
+            <li>
+              Ứng dụng <strong>tuyệt đối không</strong> đọc tin nhắn SMS cá nhân, ứng dụng trò chuyện, hay mã xác thực OTP
+              (mọi thông báo chứa từ khóa OTP/khuyến mãi đều bị bỏ qua ngay trên máy).
+            </li>
+            <li>
+              Nội dung thông báo chỉ được phân tích cục bộ trên thiết bị để trích xuất số tiền và ghi vào sổ chi tiêu;
+              <strong>không</strong> gửi bất kỳ nội dung thông báo nào lên máy chủ bên ngoài.
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>3. Đồng bộ Google Drive (Tùy chọn)</h2>
+          <p>
+            Nếu bạn chủ động đăng nhập tài khoản Google để sao lưu dữ liệu:
+          </p>
+          <ul>
+            <li>
+              Ứng dụng sử dụng luồng xác thực chuẩn Google OAuth 2.0 (PKCE) và chỉ yêu cầu phạm vi
+              <code>https://www.googleapis.com/auth/drive.appdata</code> cùng thông tin hồ sơ cơ bản (<code>openid</code>, <code>email</code>, <code>profile</code>).
+            </li>
+            <li>
+              Quyền <code>drive.appdata</code> chỉ cho phép Ví Việt truy cập tệp sao lưu riêng của chính ứng dụng
+              (<code>viviet-data.json</code>) trong thư mục ẩn của bạn trên Google Drive — ứng dụng
+              <strong>không thể</strong> xem hoặc chỉnh sửa các tệp khác trong Google Drive của bạn.
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>4. Khóa ứng dụng bằng PIN &amp; Sinh trắc học</h2>
+          <p>
+            Tính năng khóa bằng mã PIN 4 số hoặc Vân tay / Khuôn mặt sử dụng API hệ thống Android
+            (<code>androidx.biometric.BiometricPrompt</code>). Ví Việt chỉ nhận kết quả xác thực thành công/thất bại
+            từ hệ điều hành và không bao giờ truy cập hay lưu trữ dữ liệu sinh trắc học của bạn.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>5. Thông tin liên hệ</h2>
+          <p>
+            Nếu bạn có câu hỏi, yêu cầu hỗ trợ hoặc phản hồi về quyền riêng tư của ứng dụng Ví Việt, vui lòng liên hệ:
+          </p>
+          <ul>
+            <li><strong>Nhà phát triển:</strong> DinhViet</li>
+            <li><strong>Email:</strong> <a href="mailto:no1.utpanda@gmail.com">no1.utpanda@gmail.com</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ENGLISH -->
+      <section data-lang="en">
+        <div class="card">
+          <span class="pill">Core Principle: 100% Local &amp; Private</span>
+          <h2>1. 100% On-Device Data Storage</h2>
+          <p>
+            <strong>Ví Việt</strong> is an offline-first personal finance manager. All of your financial records
+            (transactions, wallets, budgets, debts, and custom categories) remain stored locally on your device.
+          </p>
+          <ul>
+            <li>We do <strong>not</strong> operate any backend server that collects or stores your financial data.</li>
+            <li>We do <strong>not</strong> track user behavior, serve third-party ads, or sell any personal data.</li>
+            <li>You retain full control to export (CSV/JSON) or erase all data at any time in Settings.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>2. Notification Listener Access (NotificationListenerService)</h2>
+          <p>
+            The optional <strong>Bank Notification Capture</strong> feature helps automatically record balance-change
+            alerts only when explicitly enabled and granted by you in Android Settings.
+          </p>
+          <ul>
+            <li>
+              <code>BankNotificationListenerService</code> processes notifications strictly on-device and only for a
+              predefined whitelist of Vietnamese banking and e-wallet apps.
+            </li>
+            <li>
+              It <strong>never</strong> reads personal SMS/chat messages or OTP codes (messages matching OTP or
+              promotional keywords are immediately discarded locally).
+            </li>
+            <li>
+              Notification content is parsed purely on your device and is <strong>never</strong> transmitted to any
+              external server.
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>3. Google Drive Backup Sync (Optional)</h2>
+          <p>
+            If you choose to sign in with Google to back up your data:
+          </p>
+          <ul>
+            <li>
+              Authentication uses official Google OAuth 2.0 with PKCE and requests only basic profile scopes
+              (<code>openid</code>, <code>email</code>, <code>profile</code>) plus
+              <code>https://www.googleapis.com/auth/drive.appdata</code>.
+            </li>
+            <li>
+              The <code>drive.appdata</code> scope restricts access strictly to Ví Việt's own hidden backup file
+              (<code>viviet-data.json</code>). The app cannot view, access, or modify any other files in your Google Drive.
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>4. PIN &amp; Biometric App Lock</h2>
+          <p>
+            Optional fingerprint/face unlock is handled exclusively by the Android OS
+            (<code>androidx.biometric.BiometricPrompt</code>). Ví Việt only receives pass/fail verification status and
+            never accesses or stores biometric templates.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2>5. Contact</h2>
+          <p>
+            For questions or privacy inquiries regarding Ví Việt, please contact:
+          </p>
+          <ul>
+            <li><strong>Developer:</strong> DinhViet</li>
+            <li><strong>Email:</strong> <a href="mailto:no1.utpanda@gmail.com">no1.utpanda@gmail.com</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="footer">
+        Ví Việt · DinhViet · <a href="mailto:no1.utpanda@gmail.com">no1.utpanda@gmail.com</a>
+      </footer>
+    </main>
+
+    <script>
+      function setLang(lang) {
+        document.body.classList.toggle('en', lang === 'en');
+        document.documentElement.lang = lang;
+        document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+        document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      }
+    </script>
+  </body>
+</html>
